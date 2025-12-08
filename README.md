@@ -1,7 +1,9 @@
 🎬 movie-app-react-tmdb
 <div align="center">
 🔍 Discover Movies You'll Enjoy — Fast & Easy
-<img src="./public/readme/hero1.png" width="700" /> </div>
+<img width="1659" height="1085" alt="image" src="https://github.com/user-attachments/assets/b4fa62f8-cbde-4932-82ee-a7340602f8b6" />
+<img width="1201" height="755" alt="Screenshot 2025-12-08 215951" src="https://github.com/user-attachments/assets/9297e3d2-56eb-49bc-9891-14be031418c9" />
+
 📌 Overview
 
 movie-app-react-tmdb adalah aplikasi pencari film yang dibangun menggunakan React + TMDB API.
